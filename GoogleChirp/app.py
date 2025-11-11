@@ -23,7 +23,7 @@ from pydantic import BaseModel
 
 MAX_AUDIO_LENGTH_SECS = 8 * 60 * 60
 
-os.environ['GOOGLE_APPLICATION_CREDENTIALS']= 'healthorbit-ai.json'
+os.environ['GOOGLE_APPLICATION_CREDENTIALS']= 'CREDENTIALS_PATH.json'
 
 # Celery setup
 celery_app = Celery("tasks", broker="redis://localhost:6379/0", backend="redis://localhost:6379/1", broker_connection_retry_on_startup=True)
